@@ -50,4 +50,4 @@ Scarica il nuovo `.dmg` dalla pagina [Releases](https://github.com/Man-Creators/
 
 ---
 
-ShirtUp · design by Manuel Sardo
+ShirtUp · design by Man
