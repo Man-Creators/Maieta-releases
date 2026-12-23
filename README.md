@@ -48,8 +48,6 @@ Al primo avvio un **tour guidato** ti mostra le parti dell'app. Puoi rivederlo q
 
 Scarica il nuovo `.zip` dalla pagina [Releases](https://github.com/Man-Creators/Maieta-releases/releases) e trascina Maieta in Applicazioni, scegliendo **Sostituisci**. I progetti e le impostazioni restano al loro posto.
 
-**Usavi ShirtUp?** Maieta è la stessa app con un nome nuovo: apre i tuoi progetti `.shirtup` e al primo avvio riprende le impostazioni. Dopo aver controllato che ci sia tutto, puoi spostare ShirtUp nel Cestino.
-
 ---
 
 Maieta · design by Man
